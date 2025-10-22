@@ -1,6 +1,6 @@
 <h1>Hi, I'm Imene Boudjadi 👋</h1>
 
-- 👩🏻‍💻 I'm a computer science student at ESI Algiers.
+- 👩🏻‍💻 I'm a computer science graduate from ESI Algiers.
 - 💻 Passionate about software engineering, development, and artificial intelligence.
 - 📫 How to reach me: <a href="mailto:ki_boudjadi@esi.dz">ki_boudjadi@esi.dz</a>
 
