@@ -2,7 +2,7 @@
 
 - 👩🏻‍💻 Computer science engineer graduated from ESI Algiers, currently a Master's student in IoT at Université Gustave Eiffel.
 - 💻 Passionate about software engineering, artificial intelligence and IoT.
-- 📫 How to reach me: <a href="mailto:imeneboudjadi@gmail.com">imeneboudjadi@gmail.com</a>
+- 📫 How to reach me : <a href="mailto:imeneboudjadi@gmail.com">imeneboudjadi@gmail.com</a>
   
 ## 🌐 Socials :
 
