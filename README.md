@@ -1,9 +1,9 @@
 <h1>Hi, I'm Imene Boudjadi 👋</h1>
 
-- 👩🏻‍💻 I'm a computer science graduate from ESI Algiers.
-- 💻 Passionate about software engineering, development, and artificial intelligence.
-- 📫 How to reach me: <a href="mailto:ki_boudjadi@esi.dz">ki_boudjadi@esi.dz</a>
-
+- 👩🏻‍💻 Computer science engineer graduated from ESI Algiers, currently a Master's student in IoT at Université Gustave Eiffel.
+- 💻 Passionate about software engineering, artificial intelligence and IoT.
+- 📫 How to reach me: <a href="mailto:imeneboudjadi@gmail.com">imeneboudjadi@gmail.com</a>
+  
 ## 🌐 Socials :
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/imene-boudjadi-34893120b/)
@@ -32,8 +32,17 @@
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![Electron](https://img.shields.io/badge/Electron-%2347848F.svg?style=for-the-badge&logo=electron&logoColor=white)
 
+### AI, DATA & IOT
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![ROS 2](https://img.shields.io/badge/ROS%202-%2322314E.svg?style=for-the-badge&logo=ros&logoColor=white)
 
 ### DATABASES
 
@@ -43,6 +52,7 @@
 ![Oracle](https://img.shields.io/badge/oracle-%23F00000.svg?style=for-the-badge&logo=oracle&logoColor=white)
 ![ORDS](https://img.shields.io/badge/ORDS-%23F80000.svg?style=for-the-badge&logo=oracle&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch)
 
 ### DESIGN
 
@@ -71,13 +81,3 @@
 </p>
 
 
-<!--
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collabzrate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
